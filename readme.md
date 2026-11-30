@@ -50,11 +50,4 @@ Pertemuan09_Transformasi_Event_Budaya/
 
 ---
 
-## Cara Menjalankan Proyek
-1. Pastikan pustaka pendukung (`pandas`, `numpy`, `matplotlib`) telah terpasang di lingkungan Python Anda.
-2. Letakkan file dataset mentah di dalam folder **`data/interim/event_budaya_bersih.csv`**.
-3. Jalankan skrip otomatisasi melalui terminal:
-   ```bash
-   python jalankan_transformasi.py
-   ```
-   Atau buka file Jupyter Notebook pada folder `notebooks/` menggunakan Google Colab / Jupyter Lab.
+
