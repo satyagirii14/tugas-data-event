@@ -4,6 +4,10 @@
 
 Repositori ini berisi alur kerja transformasi data (*Data Transformation*) untuk dataset fiktif **Event Budaya Bali** yang memuat tahapan normalisasi kategori, *parsing* tanggal campuran, pembersihan teks ulasan, pembuatan fitur turunan (*derived features*), transformasi bentuk data (*reshape wide ↔ long*), hingga penskalaan numerik (*scaling*).
 
+**nama**: kadek satya giri sardhula
+**NIM**: 2501010088
+**Kelas**: E
+
 ---
 
 ## Struktur Folder Proyek
